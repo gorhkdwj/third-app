@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# OS / 편집기
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Streamlit 비밀키 (있다면)
+.streamlit/secrets.toml
+
+# 주의: data/*.xlsx 는 배포에 필요하므로 무시하지 않습니다.
